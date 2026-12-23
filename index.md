@@ -5,9 +5,21 @@ I'm a postdoctor at Tsinghua University, working with [Prof. Yunhao Liu](http://
 Email: yuanjinliang AT tsinghua DOT edu DOT cn
 
 ## News!
-- \[2026-01\] Our paper on **embodied intelligence of things** was accepted by [Tsinghua Sci. Technol.'26](https://doi.org/10.26599/TST.2025.9010127)!
+- \[2026-12\] Two papers, **A Geometry-Aware Scheduling Framework for Sustainable Orbital Edge Computing** and **From Visibility to Availability: Boosting Satellite LoRa Link via Predictive PHY Adaptation**, were accepted by IEEE INFOCOM'27!
+- \[2026-09\] **Is Your NPU Ready for LLMs? Dissecting the Hidden Efficiency Bottlenecks in Mobile LLM Inference** was conditionally accepted (with shepherding) by ACM SIGMETRICS'27.
 - \[2026-03\] Our new survey on **foundation models for embodied navigation** [survey](https://membodied.github.io/embodied-navigation-survey/)!
+- \[2026-01\] Our paper on **embodied intelligence of things** was accepted by [Tsinghua Sci. Technol.'26](https://doi.org/10.26599/TST.2025.9010127)!
 ## Selected Publications (* = equal contributions)
+
+- \[INFOCOM'27] **A Geometry-Aware Scheduling Framework for Sustainable Orbital Edge Computing**
+
+  Liangren Xu, **Jinliang Yuan**, Hongyu Li, Ruolin Xing, Fan Dang, Yunhao Liu
+
+- \[INFOCOM'27] **From Visibility to Availability: Boosting Satellite LoRa Link via Predictive PHY Adaptation**
+
+  YunJie Li, Shuai Tong, Xianjin Xia, Ju-min Zhao, Deng-ao Li, **Jinliang Yuan**, Jiliang Wang
+
+- \[SIGMETRICS'27, conditionally accepted with shepherding] **[Is Your NPU Ready for LLMs? Dissecting the Hidden Efficiency Bottlenecks in Mobile LLM Inference](https://sigmetrics27summer.hotcrp.com/paper/393)**
 
 - \[Tsinghua Sci. Technol.'26] **EIoT: Embodied Intelligence of Things** \[[pdf](https://doi.org/10.26599/TST.2025.9010127)\]
 
