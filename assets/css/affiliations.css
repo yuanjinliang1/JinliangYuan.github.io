@@ -99,3 +99,15 @@
     margin-left: auto;
   }
 }
+
+/* On short desktop viewports, keep the fixed theme footer from covering the
+   lower sidebar. The sidebar can scroll independently to reveal all four cards. */
+@media (min-width: 961px) and (max-height: 850px) {
+  header {
+    box-sizing: border-box;
+    max-height: calc(100vh - 210px);
+    overflow-y: auto;
+    padding-bottom: 1rem;
+    scrollbar-width: thin;
+  }
+}
