@@ -8,10 +8,6 @@ Email: yuanjinliang AT tsinghua DOT edu DOT cn
 
 ### Conference Papers
 
-- \[SIGMETRICS'27, published 2026] **Is Your NPU Ready for LLMs? Dissecting the Hidden Efficiency Bottlenecks in Mobile LLM Inference** \[[DOI](https://doi.org/10.1145/3857370)\]
-
-  Guanyu Cai, Ruiming Tian, Lang Yang, Zhouhong Ren, **Jinliang Yuan**, Lingkun Li, Jiliang Wang
-
 - \[INFOCOM'27] **A Geometry-Aware Scheduling Framework for Sustainable Orbital Edge Computing**
 
   Liangren Xu, **Jinliang Yuan**, Hongyu Li, Ruolin Xing, Fan Dang, Yunhao Liu
@@ -19,6 +15,10 @@ Email: yuanjinliang AT tsinghua DOT edu DOT cn
 - \[INFOCOM'27] **From Visibility to Availability: Boosting Satellite LoRa Link via Predictive PHY Adaptation**
 
   YunJie Li, Shuai Tong, Xianjin Xia, Ju-min Zhao, Deng-ao Li, **Jinliang Yuan**, Jiliang Wang
+
+- \[SIGMETRICS’26] **Is Your NPU Ready for LLMs? Dissecting the Hidden Efficiency Bottlenecks in Mobile LLM Inference** \[[DOI](https://doi.org/10.1145/3857370)\]
+
+  Guanyu Cai, Ruiming Tian, Lang Yang, Zhouhong Ren, **Jinliang Yuan**, Lingkun Li, Jiliang Wang
 
 - \[TURC'26] **RTSG-SLAM: Towards Real-Time Semantic Gaussian SLAM for Vision-Language Navigation** \[[DOI](https://doi.org/10.1145/3833142.3833144)\]
 
