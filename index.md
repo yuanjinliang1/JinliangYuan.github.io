@@ -8,7 +8,7 @@ Email: yuanjinliang AT tsinghua DOT edu DOT cn
 
 ### Conference Papers
 
-- \[SIGMETRICS'27] **Is Your NPU Ready for LLMs? Dissecting the Hidden Efficiency Bottlenecks in Mobile LLM Inference** \[[DOI](https://doi.org/10.1145/3857370)\]
+- \[SIGMETRICS'27, published 2026] **Is Your NPU Ready for LLMs? Dissecting the Hidden Efficiency Bottlenecks in Mobile LLM Inference** \[[DOI](https://doi.org/10.1145/3857370)\]
 
   Guanyu Cai, Ruiming Tian, Lang Yang, Zhouhong Ren, **Jinliang Yuan**, Lingkun Li, Jiliang Wang
 
