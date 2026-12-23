@@ -1,29 +1,4 @@
-<style>
-.language-selector {
-  position: fixed;
-  top: 12px;
-  right: 18px;
-  z-index: 1000;
-  padding: 5px 9px;
-  border: 1px solid #d0d7de;
-  border-radius: 6px;
-  background: rgba(255, 255, 255, 0.96);
-  font-size: 0.9rem;
-}
-.language-selector a { text-decoration: none; }
-.language-selector .current { font-weight: 600; }
-@media (max-width: 600px) {
-  .language-selector { top: 8px; right: 8px; font-size: 0.8rem; }
-}
-</style>
-
-<nav class="language-selector" aria-label="Language">
-  <a class="current" href="/" aria-current="page">English</a>
-  <span aria-hidden="true"> | </span>
-  <a href="/zh/">中文</a>
-</nav>
-
-## Jinliang Yuan  袁进良
+## Jinliang Yuan
 
 I'm a postdoctor at Tsinghua University, working with [Prof. Yunhao Liu](http://tns.thss.tsinghua.edu.cn/~yunhao/en.html). I received my doctoral and bachelor's degrees from Beijing University of Posts and Telecommunications (BUPT) in 2023 and 2016, co-advised by [Prof. Shangguang Wang](http://www.sguangwang.com/) and [Prof. Mengwei Xu](https://xumengwei.github.io/). Additionally, I feel fortunate to receive remote guidance from [Prof. Yuanchun Li](https://yuanchun-li.github.io/) in at Tsinghua University. Here is my [Curriculum Vitae](/cv-yuan.pdf).
 
@@ -33,7 +8,7 @@ Email: yuanjinliang AT tsinghua DOT edu DOT cn
 
 ### Conference Papers
 
-- \[POMACS'26 / SIGMETRICS'27] **Is Your NPU Ready for LLMs? Dissecting the Hidden Efficiency Bottlenecks in Mobile LLM Inference** \[[DOI](https://doi.org/10.1145/3857370)\]
+- \[SIGMETRICS'27] **Is Your NPU Ready for LLMs? Dissecting the Hidden Efficiency Bottlenecks in Mobile LLM Inference** \[[DOI](https://doi.org/10.1145/3857370)\]
 
   Guanyu Cai, Ruiming Tian, Lang Yang, Zhouhong Ren, **Jinliang Yuan**, Lingkun Li, Jiliang Wang
 
@@ -44,6 +19,10 @@ Email: yuanjinliang AT tsinghua DOT edu DOT cn
 - \[INFOCOM'27] **From Visibility to Availability: Boosting Satellite LoRa Link via Predictive PHY Adaptation**
 
   YunJie Li, Shuai Tong, Xianjin Xia, Ju-min Zhao, Deng-ao Li, **Jinliang Yuan**, Jiliang Wang
+
+- \[TURC'26] **RTSG-SLAM: Towards Real-Time Semantic Gaussian SLAM for Vision-Language Navigation** \[[DOI](https://doi.org/10.1145/3833142.3833144)\]
+
+  Haobo Zhang, **Jinliang Yuan**, Dongqi Cai, J.Q. He, S.C. Chen, Kebin Liu
 
 - \[Satellite'25] **Towards Real-Time In-Orbit Fusion of Multimodal Remote Sensing Data** \[[DOI](https://doi.org/10.1109/Satellite67108.2025.11430424)\]
 
@@ -81,7 +60,19 @@ Email: yuanjinliang AT tsinghua DOT edu DOT cn
 
   Qipeng Wang\*, Mengwei Xu\*, Chao Jin, Xinran Dong, **Jinliang Yuan**, Xin Jin, Gang Huang, Yunxin Liu, Xuanzhe Liu
 
+- \[DataCom'21] **Mitigating App Collusion using Machine Learning** \[[DOI](https://doi.org/10.1109/DataCom53700.2021.00014)\]
+
+  Xuefei Duan, Hua Lu, **Jinliang Yuan**, Qiyang Zhang, Dongqi Cai
+
 ### Journal Papers
+
+- \[TMC'26] **Communication-Efficient Satellite-Ground Federated Learning Over Intermittent LEO Satellite Networks** \[[DOI](https://doi.org/10.1109/TMC.2026.3727683)\]
+
+  Fei Teng, Sijing Mou, Chen Yang, **Jinliang Yuan**, Qiyang Zhang, Zheng Lin, Wei Ni
+
+- \[TPCI'26] **Communication-efficient cross-device federated learning via LAN–WAN orchestration** \[[DOI](https://doi.org/10.1007/s42486-025-00210-2)\]
+
+  Jianfang Li, Liangkui Ding, Junyi Zheng, Qichao Tan, Xu Bao, **Jinliang Yuan**
 
 - \[TMC'26] **Representation Optimal Matching for Federated Learning With Noisy Labels in Remote Sensing** \[[DOI](https://doi.org/10.1109/TMC.2025.3649179)\]
 
