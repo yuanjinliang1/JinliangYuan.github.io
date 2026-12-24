@@ -44,11 +44,31 @@ header > img {
   margin-inline: auto;
 }
 
-/* Each supplied banner includes its own background and wordmark. */
+/* Use the tallest banner's proportions for every link. */
+.affiliation-banner {
+  display: grid;
+  align-items: center;
+  aspect-ratio: 435 / 88;
+}
+
 .affiliation-banner img {
   display: block;
   width: 100%;
   height: auto;
+}
+
+.affiliation-banner--bupt {
+  background-color: #7e1616;
+}
+
+/* Mask the light top edge, including pixels blended during downscaling. */
+.affiliation-banner--bupt img {
+  clip-path: inset(3% 0 0);
+}
+
+/* Extend the original GIX gradient above and below the centered image. */
+.affiliation-banner--gix {
+  border-image: url("../../img/affiliations/tsinghua-gix-banner.png") 1 0 / 50% 0 stretch;
 }
 
 .affiliation-links a:focus-visible {
