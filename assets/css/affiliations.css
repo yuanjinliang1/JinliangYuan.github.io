@@ -44,30 +44,6 @@ header > img {
   margin-inline: auto;
 }
 
-.affiliation-bupt {
-  display: flex;
-  align-items: center;
-  gap: 0.375rem;
-  padding: 0.25rem 0.375rem;
-  border: 1px solid #e3e7eb;
-  color: #515b66;
-  font-size: 0.72rem;
-  line-height: 1.25;
-  text-align: left;
-  text-wrap: balance;
-}
-
-.affiliation-bupt:hover {
-  font-weight: inherit;
-  text-decoration: underline;
-}
-
-.affiliation-bupt img {
-  flex: none;
-  width: 24px;
-  height: auto;
-}
-
 /* Each supplied banner includes its own background and wordmark. */
 .affiliation-banner img {
   display: block;
