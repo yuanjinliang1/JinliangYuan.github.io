@@ -1,6 +1,8 @@
 ## Jinliang Yuan
 
-I'm a postdoctor at Tsinghua University, working with [Prof. Yunhao Liu](http://tns.thss.tsinghua.edu.cn/~yunhao/en.html). I received my doctoral and bachelor's degrees from Beijing University of Posts and Telecommunications (BUPT) in 2023 and 2016, co-advised by [Prof. Shangguang Wang](http://www.sguangwang.com/) and [Prof. Mengwei Xu](https://xumengwei.github.io/). Additionally, I feel fortunate to receive remote guidance from [Prof. Yuanchun Li](https://yuanchun-li.github.io/) in at Tsinghua University. Here is my [Curriculum Vitae](/cv-yuan.pdf).
+I am an Assistant Research Fellow at Tsinghua University’s [Global Innovation Exchange (GIX)](https://gix.tsinghua.edu.cn/). I am also a postdoctoral researcher at Tsinghua, working with [Prof. Yunhao Liu](http://tns.thss.tsinghua.edu.cn/~yunhao/en.html).
+
+I earned my doctorate in 2023 and my bachelor’s degree in 2016, both from Beijing University of Posts and Telecommunications (BUPT). My co-advisors were [Prof. Shangguang Wang](http://www.sguangwang.com/) and [Prof. Mengwei Xu](https://xumengwei.github.io/). I am grateful for the remote guidance I receive from [Prof. Yuanchun Li](https://yuanchun-li.github.io/) at Tsinghua University.
 
 Email: yuanjinliang AT tsinghua DOT edu DOT cn
 
@@ -93,12 +95,6 @@ Email: yuanjinliang AT tsinghua DOT edu DOT cn
 - \[IEEE TBD'24] **Resource-Aware Federated Neural Architecture Search over Heterogeneous Mobile Devices** \[[DOI](https://doi.org/10.1109/TBDATA.2022.3227403)\]
 
   **Jinliang Yuan**, Mengwei Xu, Yuxin Zhao, Kaigui Bian, Gang Huang, Xuanzhe Liu, and Shangguang Wang
-
-### Preprint
-
-- \[TechRxiv'25] **Edge Intelligence from Space: A Survey and Future Challenges** \[[Preprint](https://doi.org/10.36227/techrxiv.176300423.38782373/v1)\]
-
-  Huashuo Liu, Sheng Sun, Yali Chen, Yuwei Wang, Weiwei Jiang, **Jinliang Yuan**, Chen Yang, Qixun Tang, Junyu Lai, Min Liu, Ke Xu
 
 ## Academic Service
 - PC member: \[NCSC-edge'22] \[MobiCom-EdgeFM'25]
